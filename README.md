@@ -26,7 +26,7 @@ Display the updated MST and total weight
 
 ---
 
-## 🏗️ Project Structure
+## Project Structure
 
 bonus/
 ├── src/
